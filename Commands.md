@@ -3,13 +3,14 @@
 57 slash commands. Type `/` in Cowork or a chat to see them, or just ask in plain
 English - every command is a shortcut for something you can phrase yourself.
 
-> [!NOTE]
+> [!WARNING]
 > Commands that change RecruitCRM are marked **write**. Every one previews first and applies
 > only on your explicit confirmation. Nothing is written on the model's judgement alone.
 
 > [!NOTE]
 > You can further specify commands by adding context after the command.
 > For Example: using **/find**, append the command with text like **a candidate that fits X criteria**
+>
 > /find a candidate that hasn't been contacted yet this week
 
 ## Your day
