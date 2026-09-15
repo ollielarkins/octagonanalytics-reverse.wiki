@@ -11,7 +11,7 @@ English - every command is a shortcut for something you can phrase yourself.
 > You can further specify commands by adding context after the command.
 > For Example: using **/find**, append the command with text like **a candidate that fits X criteria**
 >
-> /find a candidate that hasn't been contacted yet this week
+> _"/find a candidate that hasn't been contacted yet this week"_
 
 ## Your day
 
