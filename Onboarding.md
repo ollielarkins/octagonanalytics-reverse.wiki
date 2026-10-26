@@ -57,6 +57,13 @@ Dashboard" with a whole-team table instead, your token is resolving as an admin 
 If you get an authentication error, your token is wrong or revoked. If nothing happens at all, the
 connector isn't enabled in that chat.
 
+### What admins can see
+
+Admins can see how each person uses the platform: which features, how often, when, and what kind
+of change was made (e.g. "3 stage moves on 12/10/2026"). They can't see which candidate or what you
+wrote through this view, and chats that don't use the Octagon connector aren't counted. It exists to
+help people get set up and to spot problems, not to measure performance.
+
 ---
 
 ## Part 2 — Read this before you trust a number
@@ -83,6 +90,10 @@ to a client.
 ## Part 3 — Your first week
 
 ### Day 1 — your desk
+
+If you're in the action queue pilot, your day starts in Slack: at 08:30 a DM lists your calls for
+today, ranked. Ask Claude **prep my queue** (or type `/queue`) and the admin for each one is drafted for
+you to check. Press **Done** on a call in Slack and it logs a note in RecruitCRM once you confirm.
 
 > show me my dashboard
 
